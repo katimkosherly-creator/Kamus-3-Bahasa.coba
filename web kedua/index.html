@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kamus 3 Bahasa: Inggris - Indonesia - Muyu</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Kamus 3 Bahasa</h1>
+        <p class="subtitle">Inggris — Indonesia — Muyu</p>
+
+        <!-- Kotak Pencarian -->
+        <div class="search-box">
+            <input type="text" id="searchInput" placeholder="Cari kata dalam bahasa Inggris, Indonesia, atau Muyu...">
+        </div>
+
+        <!-- Tabel Kosakata -->
+        <div class="table-container">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Bahasa Inggris</th>
+                        <th>Bahasa Indonesia</th>
+                        <th>Bahasa Muyu</th>
+                    </tr>
+                </thead>
+                <tbody id="dictionaryBody">
+                    <!-- Data akan dimasukkan secara otomatis oleh JavaScript -->
+                </tbody>
+            </table>
+            <div id="noResult" class="no-result" style="display: none;">Kata tidak ditemukan.</div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
